@@ -29,3 +29,8 @@ of simultaneously.
 
 The downside is ensuring thread safety on the components and making sure that no two systems try to dispose the exact 
 same entities.
+
+## Update Schedule
+
+The disposal system runs in the `PresentationGroup` under the `DisposalGroup`. Ideally, the disposal group should be the 
+last system to run such that during the next frame, the entity is properly disposed of.
