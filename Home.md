@@ -1,5 +1,8 @@
 ReactiveDisposal is built upon Unity's Entity Component System and helps manage `unsafe` memory on any entity.
 
+# API Reference
+For the API, please look [here](Reference)
+
 # QuickStart
 
 ## Installing
