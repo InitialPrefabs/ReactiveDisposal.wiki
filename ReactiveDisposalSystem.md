@@ -17,6 +17,8 @@ to ensure that the `ISystemStateComponentData` is properly removed and the entit
 You don't have to remove the `UnmanagedMemTag` yourself. When we schedule a destruction of an entity, what Unity's 
 ECS framework does is unlink all `IComponentData`s and default the entity into a free list so that it can be reused later.
 
+See information about [BlobProxy](BlobProxy) to understand how `UnmanagedMemTag` is attached to the entity.
+
 ## Limitations and Caveats
 
 For each unmanaged type you create, you must create a subsequent system to release that memory. This _does_ mean that your 
